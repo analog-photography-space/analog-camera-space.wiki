@@ -1,6 +1,6 @@
 The following cameras are intentionally not listed on [analogcamera.space](https://analogcamera.space):
 
-| Manufacturer | Camera | Reason |
+| Manufacturer | Cameras | Reason |
 | - | - | - |
 | Black Art Woodcraft | All | discontinued |
 | Frica | All | discontinued |
