@@ -3,6 +3,7 @@ The following cameras are intentionally not listed on [analogcamera.space](https
 | Manufacturer | Cameras | Reason |
 | - | - | - |
 | Black Art Woodcraft | All | discontinued |
+| Cambo | SC-2 Basic | discontinued |
 | Frica | All | discontinued |
 | Horseman | All | discontinued |
 | Plaubel | All | discontinued |
