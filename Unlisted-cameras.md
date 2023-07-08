@@ -4,6 +4,7 @@ The following cameras are intentionally not listed on [analogcamera.space](https
 | - | - | - | - |
 | Black Art Woodcraft | All | discontinued | - |
 | Cambo | SC-2 Basic | discontinued | - |
+| DAYI | All | unclear | - |
 | Frica | All | discontinued | - |
 | Horseman | All | discontinued | - |
 | Plaubel | All | discontinued | http://www.plaubel.com/ |
