@@ -10,4 +10,5 @@ The following cameras are intentionally not listed on [analogcamera.space](https
 | Ritter | All | low availability | https://www.lg4mat.net/ |
 | Star Camera Company | All | discontinued | - |
 | VDS cameras | All | discontinued? | - |
-| Walker| All | discontinued? | https://www.walkercameras.com/ |
+| Walker | All | discontinued? | https://www.walkercameras.com/ |
+| Wanderlust | Travelwide | low availability | https://wanderlustcameras.com/ |
