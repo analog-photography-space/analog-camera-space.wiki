@@ -1,11 +1,13 @@
 The following cameras are intentionally not listed on [analogcamera.space](https://analogcamera.space):
 
-| Manufacturer | Cameras | Reason |
-| - | - | - |
-| Black Art Woodcraft | All | discontinued |
-| Cambo | SC-2 Basic | discontinued |
-| Frica | All | discontinued |
-| Horseman | All | discontinued |
-| Plaubel | All | discontinued |
-| Star Camera Company | All | discontinued |
-| VDS cameras | All | discontinued |
+| Manufacturer | Cameras | Reason | Website |
+| - | - | - | - |
+| Black Art Woodcraft | All | discontinued | - |
+| Cambo | SC-2 Basic | discontinued | - |
+| Frica | All | discontinued | - |
+| Horseman | All | discontinued | - |
+| Plaubel | All | discontinued | - |
+| Ritter | All | low availability | https://www.lg4mat.net/ |
+| Star Camera Company | All | discontinued | - |
+| VDS cameras | All | discontinued | - |
+| Walker| All | discontinued? | https://www.walkercameras.com/ |
